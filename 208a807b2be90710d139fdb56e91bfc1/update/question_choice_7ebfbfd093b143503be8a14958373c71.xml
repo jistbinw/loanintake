@@ -1,23 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
+        <misc>0</misc>
         <order>500</order>
         <published_ref/>
         <question display_value="Loan Type">7457731c93fd03503be8a14958373caf</question>
+        <rec_misc>0</rec_misc>
         <sys_class_name>question_choice</sys_class_name>
         <sys_created_by>janice.enwefa</sys_created_by>
         <sys_created_on>2026-06-27 02:17:57</sys_created_on>
         <sys_id>7ebfbfd093b143503be8a14958373c71</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
+        <sys_name>Conventional</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
         <sys_policy/>
         <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>question_choice_7ebfbfd093b143503be8a14958373c71</sys_update_name>
         <sys_updated_by>janice.enwefa</sys_updated_by>
         <sys_updated_on>2026-06-27 02:17:57</sys_updated_on>
         <text>Conventional</text>
         <value>conventional</value>
     </question_choice>
     <fx_price action="delete_multiple" query="id=7ebfbfd093b143503be8a14958373c71"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>misc</field>
+        <id>7ebfbfd093b143503be8a14958373c71</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-27 02:57:26</sys_created_on>
+        <sys_id>41c88cac933543503be8a14958373cf1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-27 02:57:26</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>rec_misc</field>
+        <id>7ebfbfd093b143503be8a14958373c71</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-27 02:57:26</sys_created_on>
+        <sys_id>cdc88cac933543503be8a14958373cef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-27 02:57:26</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
 </record_update>
