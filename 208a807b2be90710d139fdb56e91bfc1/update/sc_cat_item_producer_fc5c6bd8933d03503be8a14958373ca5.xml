@@ -85,7 +85,8 @@
 * Use `producer.var1` to access variables
 */
 
-]]></script>
+current.status = 'Submitted';
+current.source = 'ServiceNow';]]></script>
         <short_description>Submit Loan Application Document for AI Processing</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
@@ -94,14 +95,14 @@
         <sys_created_by>janice.enwefa</sys_created_by>
         <sys_created_on>2026-06-27 01:22:48</sys_created_on>
         <sys_id>fc5c6bd8933d03503be8a14958373ca5</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>Submit Loan Application</sys_name>
         <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
         <sys_policy/>
         <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
         <sys_update_name>sc_cat_item_producer_fc5c6bd8933d03503be8a14958373ca5</sys_update_name>
         <sys_updated_by>janice.enwefa</sys_updated_by>
-        <sys_updated_on>2026-06-27 02:57:28</sys_updated_on>
+        <sys_updated_on>2026-06-28 00:45:19</sys_updated_on>
         <table_name>x_kest_ai_powere_3_loan_application</table_name>
         <taxonomy_topic/>
         <template/>
@@ -110,7 +111,7 @@
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>3</version>
+        <version>5</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
