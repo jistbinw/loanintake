@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_di_integration_setup">
+    <sys_di_integration_setup action="DELETE">
+        <condition/>
+        <create_flow>true</create_flow>
+        <flow display_value="DocIntel Extract Values Flow - Mortgage Loan Application Extraction - Extract Loan App">1bde5ebc2bb90b50d139fdb56e91bfa3</flow>
+        <flow_conditions>statusCHANGESTODone^source_table=x_kest_ai_powere_3_loan_application^task_definition=e8c892342b790b50d139fdb56e91bf00</flow_conditions>
+        <mluc_id/>
+        <name>Extract Loan App</name>
+        <sys_class_name>sys_di_integration_setup</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 08:31:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>53de9abc2bb90b50d139fdb56e91bf15</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Extract Loan App</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_di_integration_setup_53de9abc2bb90b50d139fdb56e91bf15</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 08:31:43</sys_updated_on>
+        <target_table>x_kest_ai_powere_3_loan_application</target_table>
+        <task_definition display_value="Mortgage Loan Application Extraction">e8c892342b790b50d139fdb56e91bf00</task_definition>
+        <trigger>x_kest_ai_powere_3_loan_application</trigger>
+        <type>extract_values</type>
+    </sys_di_integration_setup>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</application>
+        <file_path/>
+        <instance_id>2c40d1dafb22929452b0f3585eefdc22</instance_id>
+        <instance_name>ven07638</instance_name>
+        <name>sys_di_integration_setup_53de9abc2bb90b50d139fdb56e91bf15</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_di_integration_setup"><sys_di_integration_setup action="INSERT_OR_UPDATE"><condition/><create_flow>true</create_flow><flow display_value="DocIntel Extract Values Flow - Mortgage Loan Application Extraction - Extract Loan App">1bde5ebc2bb90b50d139fdb56e91bfa3</flow><flow_conditions>statusCHANGESTODone^source_table=x_kest_ai_powere_3_loan_application^task_definition=e8c892342b790b50d139fdb56e91bf00</flow_conditions><mluc_id/><name>Extract Loan App</name><sys_class_name>sys_di_integration_setup</sys_class_name><sys_created_by>janice.enwefa</sys_created_by><sys_created_on>2026-06-28 08:31:41</sys_created_on><sys_domain>global</sys_domain><sys_id>53de9abc2bb90b50d139fdb56e91bf15</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Extract Loan App</sys_name><sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package><sys_policy/><sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope><sys_update_name>sys_di_integration_setup_53de9abc2bb90b50d139fdb56e91bf15</sys_update_name><sys_updated_by>janice.enwefa</sys_updated_by><sys_updated_on>2026-06-28 08:31:43</sys_updated_on><target_table>x_kest_ai_powere_3_loan_application</target_table><task_definition display_value="Mortgage Loan Application Extraction">e8c892342b790b50d139fdb56e91bf00</task_definition><trigger>x_kest_ai_powere_3_loan_application</trigger><type>extract_values</type></sys_di_integration_setup></record_update>]]></payload>
+        <payload_hash>391216082</payload_hash>
+        <record_name>Extract Loan App</record_name>
+        <reverted_from/>
+        <source>3c8a807b2be90710d139fdb56e91bfc4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 08:31:43</sys_created_on>
+        <sys_id>a7de9ebc2bb90b50d139fdb56e91bf5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f0d5b1f9e0000001</sys_recorded_at>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 08:31:43</sys_updated_on>
+        <type>Integration Setup</type>
+        <update_guid>e3de9ebc2eb90b50f397a405badf7c5a</update_guid>
+        <update_guid_history>e3de9ebc2eb90b50f397a405badf7c5a:391216082</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 09:27:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_di_integration_setup">sys_di_integration_setup</sys_db_object>
+        <sys_id>14cc6d55a830449abb7204f13fba4a64</sys_id>
+        <sys_metadata>53de9abc2bb90b50d139fdb56e91bf15</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Extract Loan App</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_scope_delete display_value="">076ff8ec354143348178c164198c9510</sys_scope_delete>
+        <sys_update_name>sys_di_integration_setup_53de9abc2bb90b50d139fdb56e91bf15</sys_update_name>
+        <sys_update_version display_value="sys_di_integration_setup_53de9abc2bb90b50d139fdb56e91bf15">a7de9ebc2bb90b50d139fdb56e91bf5b</sys_update_version>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 09:27:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

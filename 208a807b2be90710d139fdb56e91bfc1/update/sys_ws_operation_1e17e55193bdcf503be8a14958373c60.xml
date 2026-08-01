@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>GET</http_method>
+        <name>Get Records by Sys ID</name>
+        <operation_script><![CDATA[(function process(request, response) {
+
+    var TABLE = "x_kest_ai_powere_3_loan_application";
+    var sysId = String(request.pathParams.sys_id || "");
+
+    var gr = new GlideRecord(TABLE);
+
+    if (!sysId || !gr.get(sysId)) {
+        response.setStatus(404);
+        response.setBody({
+            success: false,
+            error: "Record not found"
+        });
+        return;
+    }
+
+    response.setStatus(200);
+    response.setBody({
+        success: true,
+        record: {
+            sys_id: gr.getUniqueValue(),
+            record_number: gr.isValidField("number") ? gr.getDisplayValue("number") : gr.getUniqueValue(),
+
+            title: gr.getValue("title"),
+            description: gr.getValue("description"),
+            status: gr.getDisplayValue("status"),
+            source: gr.getValue("source"),
+
+            full_name: gr.getValue("full_name"),
+            email: gr.getValue("email"),
+            phone_number: gr.getValue("phone_number"),
+            date_of_birth: gr.getValue("date_of_birth"),
+            loan_type: gr.getValue("loan_type"),
+            requested_loan_amount: gr.getValue("requested_loan_amount"),
+            property_address: gr.getValue("property_address"),
+
+            down_payment_amount: gr.getValue("down_payment_amount"),
+            annual_income: gr.getValue("annual_income"),
+            bank_balance_assets: gr.getValue("bank_balance_assets"),
+            tax_year_reviewed: gr.getValue("tax_year_reviewed"),
+            employer_name: gr.getValue("employer_name"),
+            employment_length: gr.getValue("employment_length"),
+            job_title: gr.getValue("job_title"),
+
+            ai_summary: gr.getValue("ai_summary"),
+            ai_confidence: gr.getValue("ai_confidence"),
+            ai_category: gr.getValue("ai_category"),
+            ai_missing_information: gr.getValue("ai_missing_information"),
+            ai_recommendation: gr.getValue("ai_recommendation"),
+            ai_risk_notes: gr.getValue("ai_risk_notes"),
+
+            assigned_reviewer: gr.getDisplayValue("assigned_reviewer"),
+            assigned_reviewer_sys_id: gr.getValue("assigned_reviewer"),
+            approval_status: gr.getDisplayValue("approval_status"),
+            reviewer_notes: gr.getValue("reviewer_notes"),
+            review_date: gr.getValue("review_date")
+        }
+    });
+
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_kest_ai_powere_3/ai_powered_loan_application_api/records/{sys_id}</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/records/{sys_id}</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-29 17:55:49</sys_created_on>
+        <sys_id>1e17e55193bdcf503be8a14958373c60</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Get Records by Sys ID</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_ws_operation_1e17e55193bdcf503be8a14958373c60</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-30 09:26:36</sys_updated_on>
+        <web_service_definition display_value="AI Powered Loan Application API">a434cb0993b14f503be8a14958373c67</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

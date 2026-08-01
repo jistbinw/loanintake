@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_di_key">
+    <sys_di_key action="DELETE">
+        <active>true</active>
+        <additional_details/>
+        <description>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decision.</description>
+        <display_name>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decision.</display_name>
+        <group_index>0</group_index>
+        <key_config/>
+        <key_group/>
+        <mandatory>true</mandatory>
+        <metadata>{"hybridFieldType":"Question","key_prediction_type":"question"}</metadata>
+        <name>Summarize this loan application for an u</name>
+        <order>10</order>
+        <prediction_method/>
+        <stp_threshold/>
+        <synonym/>
+        <sys_class_name>sys_di_key</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 03:26:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>890991fc2b75c750d139fdb56e91bf39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decis</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_di_key_890991fc2b75c750d139fdb56e91bf39</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 03:26:32</sys_updated_on>
+        <target_field>ai_summary</target_field>
+        <target_table>x_kest_ai_powere_3_loan_application</target_table>
+        <task_definition display_value="Janice - Home Loan Document Extraction">63a80d7c2b31c750d139fdb56e91bf32</task_definition>
+        <total_used_positive_samples>0</total_used_positive_samples>
+        <type>Text</type>
+    </sys_di_key>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</application>
+        <file_path/>
+        <instance_id>2c40d1dafb22929452b0f3585eefdc22</instance_id>
+        <instance_name>ven07638</instance_name>
+        <name>sys_di_key_890991fc2b75c750d139fdb56e91bf39</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_di_key"><sys_di_key action="INSERT_OR_UPDATE"><active>true</active><additional_details/><description>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decision.</description><display_name>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decision.</display_name><group_index>0</group_index><key_config/><key_group/><mandatory>true</mandatory><metadata>{"hybridFieldType":"Question","key_prediction_type":"question"}</metadata><name>Summarize this loan application for an u</name><order>10</order><prediction_method/><stp_threshold/><synonym/><sys_class_name>sys_di_key</sys_class_name><sys_created_by>janice.enwefa</sys_created_by><sys_created_on>2026-06-28 03:26:32</sys_created_on><sys_domain>global</sys_domain><sys_id>890991fc2b75c750d139fdb56e91bf39</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decis</sys_name><sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package><sys_policy/><sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope><sys_update_name>sys_di_key_890991fc2b75c750d139fdb56e91bf39</sys_update_name><sys_updated_by>janice.enwefa</sys_updated_by><sys_updated_on>2026-06-28 03:26:32</sys_updated_on><target_field>ai_summary</target_field><target_table>x_kest_ai_powere_3_loan_application</target_table><task_definition display_value="Janice - Home Loan Document Extraction">63a80d7c2b31c750d139fdb56e91bf32</task_definition><total_used_positive_samples>0</total_used_positive_samples><type>Text</type></sys_di_key></record_update>]]></payload>
+        <payload_hash>566428904</payload_hash>
+        <record_name>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property a</record_name>
+        <reverted_from/>
+        <source>3c8a807b2be90710d139fdb56e91bfc4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 03:26:32</sys_created_on>
+        <sys_id>9d0991fc2b75c750d139fdb56e91bf3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f0c43b8800000001</sys_recorded_at>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 03:26:32</sys_updated_on>
+        <type>Field</type>
+        <update_guid>590991fc5375c7500a225592fb20183e</update_guid>
+        <update_guid_history>590991fc5375c7500a225592fb20183e:566428904</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 08:02:03</sys_created_on>
+        <sys_db_object display_value="" name="sys_di_key">sys_di_key</sys_db_object>
+        <sys_id>138a79bac8704d008bfa1c69e3767e24</sys_id>
+        <sys_metadata>890991fc2b75c750d139fdb56e91bf39</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Summarize this loan application for an underwriter. Include the applicant’s loan purpose, property address, down payment, employer, job title, employment length, annual income, bank balance/assets, and tax year reviewed. Do not make a final approval decis</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_scope_delete display_value="">076ff8ec354143348178c164198c9510</sys_scope_delete>
+        <sys_update_name>sys_di_key_890991fc2b75c750d139fdb56e91bf39</sys_update_name>
+        <sys_update_version display_value="sys_di_key_890991fc2b75c750d139fdb56e91bf39">9d0991fc2b75c750d139fdb56e91bf3f</sys_update_version>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 08:02:03</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

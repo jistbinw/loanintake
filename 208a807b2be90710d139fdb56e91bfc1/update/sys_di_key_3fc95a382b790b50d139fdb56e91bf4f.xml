@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_di_key">
+    <sys_di_key action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_details/>
+        <description>Identify the main title or purpose of the document. This may appear as mortgage loan application, home loan application, borrower application, refinance application, or residential loan application.</description>
+        <display_name>Title</display_name>
+        <group_index>0</group_index>
+        <key_config/>
+        <key_group/>
+        <mandatory>true</mandatory>
+        <metadata>{"hybridFieldType":"Field","key_prediction_type":"extraction"}</metadata>
+        <name>Title</name>
+        <order>0</order>
+        <prediction_method/>
+        <stp_threshold/>
+        <synonym/>
+        <sys_class_name>sys_di_key</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 08:09:37</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3fc95a382b790b50d139fdb56e91bf4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Title</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_di_key_3fc95a382b790b50d139fdb56e91bf4f</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 08:09:37</sys_updated_on>
+        <target_field>title</target_field>
+        <target_table>x_kest_ai_powere_3_loan_application</target_table>
+        <task_definition display_value="Mortgage Loan Application Extraction">e8c892342b790b50d139fdb56e91bf00</task_definition>
+        <total_used_positive_samples>0</total_used_positive_samples>
+        <type>Text</type>
+    </sys_di_key>
+</record_update>

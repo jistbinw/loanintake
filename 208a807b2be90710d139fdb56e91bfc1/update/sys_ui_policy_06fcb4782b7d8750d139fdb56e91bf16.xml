@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_policy">
+    <sys_ui_policy action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conditions/>
+        <description/>
+        <global>true</global>
+        <inherit>false</inherit>
+        <isolate_script>true</isolate_script>
+        <model_id/>
+        <model_table/>
+        <on_load>true</on_load>
+        <order>200</order>
+        <reverse_if_false>true</reverse_if_false>
+        <run_scripts>true</run_scripts>
+        <script_false><![CDATA[function onCondition() {
+
+}]]></script_false>
+        <script_true><![CDATA[function onCondition() {
+    var status = g_form.getValue('status');
+
+    var isApplicant = g_user.hasRole('x_kest_ai_powere_3.loan_applicant') &&
+        !g_user.hasRole('x_kest_ai_powere_3.loan_underwriter') &&
+        !g_user.hasRole('x_kest_ai_powere_3.loan_admin');
+
+    var isUnderwriterOrAdmin =
+        g_user.hasRole('x_kest_ai_powere_3.loan_underwriter') ||
+        g_user.hasRole('x_kest_ai_powere_3.loan_admin');
+
+    var aiFields = [
+        'ai_summary',
+        'ai_confidence',
+        'ai_category',
+        'ai_missing_information',
+        'ai_recommendation',
+        'ai_risk_notes'
+    ];
+
+    var reviewFields = [
+        'assigned_reviewer',
+        'approval_status',
+        'reviewer_notes',
+        'review_date'
+    ];
+
+    if (isApplicant) {
+        for (var i = 0; i < aiFields.length; i++) {
+            g_form.setDisplay(aiFields[i], false);
+            g_form.setReadOnly(aiFields[i], true);
+        }
+
+        for (var j = 0; j < reviewFields.length; j++) {
+            g_form.setDisplay(reviewFields[j], true);
+            g_form.setReadOnly(reviewFields[j], true);
+        }
+    }
+
+    if (isUnderwriterOrAdmin) {
+        for (var k = 0; k < aiFields.length; k++) {
+            g_form.setDisplay(aiFields[k], true);
+            g_form.setReadOnly(aiFields[k], true);
+        }
+
+        for (var m = 0; m < reviewFields.length; m++) {
+            g_form.setDisplay(reviewFields[m], true);
+
+            if (status == 'Ready for Manual Review') {
+                g_form.setReadOnly(reviewFields[m], false);
+            } else {
+                g_form.setReadOnly(reviewFields[m], true);
+            }
+        }
+    }
+}]]></script_true>
+        <set_values/>
+        <short_description>Role Based Form Control</short_description>
+        <sys_class_name>sys_ui_policy</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 01:35:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>06fcb4782b7d8750d139fdb56e91bf16</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Role Based Form Control</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_ui_policy_06fcb4782b7d8750d139fdb56e91bf16</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 22:25:29</sys_updated_on>
+        <table>x_kest_ai_powere_3_loan_application</table>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_ui_policy>
+</record_update>
