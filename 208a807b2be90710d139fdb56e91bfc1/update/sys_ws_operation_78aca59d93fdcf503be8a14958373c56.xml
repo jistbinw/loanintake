@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>PATCH</http_method>
+        <name>Update Record</name>
+        <operation_script><![CDATA[(function process(request, response) {
+
+    var TABLE = "x_kest_ai_powere_3_loan_application";
+    var sysId = String(request.pathParams.sys_id || "");
+    var body = request.body.data || {};
+
+    var gr = new GlideRecord(TABLE);
+
+    if (!sysId || !gr.get(sysId)) {
+        response.setStatus(404);
+        response.setBody({
+            success: false,
+            error: "Record not found"
+        });
+        return;
+    }
+
+    var statusMap = {
+    "New": "Submitted",
+    "Submitted": "Submitted",
+    "In Progress": "Processing",
+    "Processing": "Processing",
+    "Pending Review": "Ready for Manual Review",
+    "Ready for Manual Review": "Ready for Manual Review",
+    "Complete": "Completed",
+    "Completed": "Completed",
+    "Rejected": "Completed"
+};
+
+    if (body.status) {
+        var requestedStatus = String(body.status);
+        var internalStatus = statusMap[requestedStatus] || requestedStatus;
+        gr.setValue("status", internalStatus);
+    }
+
+    if (body.approval_status) {
+        gr.setValue("approval_status", String(body.approval_status));
+    }
+
+    if (body.assigned_reviewer) {
+        var user = new GlideRecord("sys_user");
+        user.addQuery("name", String(body.assigned_reviewer));
+        user.setLimit(1);
+        user.query();
+
+        if (user.next()) {
+            gr.setValue("assigned_reviewer", user.getUniqueValue());
+        }
+    }
+
+    if (body.reviewer_notes) {
+        gr.setValue("reviewer_notes", String(body.reviewer_notes));
+    }
+
+    if (body.review_date) {
+        gr.setValue("review_date", String(body.review_date));
+    }
+
+    gr.update();
+
+    response.setStatus(200);
+    response.setBody({
+        success: true,
+        sys_id: gr.getUniqueValue(),
+        record_number: gr.isValidField("number") ? gr.getDisplayValue("number") : gr.getUniqueValue(),
+        title: gr.getValue("title"),
+        status: body.status ? String(body.status) : gr.getDisplayValue("status"),
+        internal_status: gr.getValue("status"),
+        approval_status: gr.getDisplayValue("approval_status"),
+        assigned_reviewer: gr.getDisplayValue("assigned_reviewer"),
+        reviewer_notes: gr.getValue("reviewer_notes"),
+        review_date: gr.getValue("review_date"),
+        message: "Record updated successfully."
+    });
+
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_kest_ai_powere_3/ai_powered_loan_application_api/records/{sys_id}</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/records/{sys_id}</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-29 18:12:03</sys_created_on>
+        <sys_id>78aca59d93fdcf503be8a14958373c56</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Update Record</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_ws_operation_78aca59d93fdcf503be8a14958373c56</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-30 09:42:03</sys_updated_on>
+        <web_service_definition display_value="AI Powered Loan Application API">a434cb0993b14f503be8a14958373c67</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

@@ -1,0 +1,1072 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=12478000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>e0b9ab9feb702110f2549bf12a5228e6</copied_from>
+        <copied_from_name>Task Processing Flow Template</copied_from_name>
+        <description>DocDataExtractor Flow Template for processing a task</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>docintel_task_processing_flow__janice__home_loan_document_extraction__process_loan_application</internal_name>
+        <label_cache>[{"name":"Created_1.table_name","label":"Trigger - Record Created➛Incident Table","reference":"incident","reference_display":"Incident","type":"table_name","base_type":"table_name","attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Incident Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"incident","column_name":"sys_id"},{"name":"6e1fa36a-f09d-4993-afc2-b4d3ade21307.task_id","label":"1 - DocIntel - Create a Document Task➛Task ID","reference_display":"Task ID","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a7335496-1038-4dd2-8efb-a38349d0513f"}}]</label_cache>
+        <master_snapshot>4476e5302bb9c750d139fdb56e91bf3b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>932416bc2bf50b50d139fdb56e91bf47</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:16:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5094e1382b79c750d139fdb56e91bf8c</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_hub_flow_5094e1382b79c750d139fdb56e91bf8c</sys_update_name>
+        <sys_updated_by>alex.n</sys_updated_by>
+        <sys_updated_on>2026-06-28 09:13:03</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>a32456bc2bf50b50d139fdb56e91bf83</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_variable_value action="DELETE" query="document_key=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_flow_record_trigger action="DELETE">
+        <active>true</active>
+        <condition table="x_kest_ai_powere_3_loan_application">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 07:45:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>932416bc2bf50b50d139fdb56e91bf47</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:45:00</sys_updated_on>
+        <table>x_kest_ai_powere_3_loan_application</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="DELETE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>5094e1382b79c750d139fdb56e91bf8c</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 07:45:00</sys_created_on>
+        <sys_id>572416bc2bf50b50d139fdb56e91bf48</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:45:00</sys_updated_on>
+        <trigger display_value="">932416bc2bf50b50d139fdb56e91bf47</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="DELETE" query="identifier=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN572416bc2bf50b50d139fdb56e91bf48"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN5094e1382b79c750d139fdb56e91bf9a"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>5094e1382b79c750d139fdb56e91bf8c</id>
+        <name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:16:59</sys_created_on>
+        <sys_id>5094e1382b79c750d139fdb56e91bf9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:16:59</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=5094e1382b79c750d139fdb56e91bf9a"/>
+    <sys_hub_flow_input action="DELETE" query="model=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN5494e1382b79c750d139fdb56e91bfae,d094e1382b79c750d139fdb56e91bfa6,f337e5342bb9c750d139fdb56e91bf37"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</model>
+        <model_id>5094e1382b79c750d139fdb56e91bf8c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:16:59</sys_created_on>
+        <sys_id>5494e1382b79c750d139fdb56e91bfae</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:25:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=5494e1382b79c750d139fdb56e91bfae"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</model>
+        <model_id>5094e1382b79c750d139fdb56e91bf8c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:16:59</sys_created_on>
+        <sys_id>d094e1382b79c750d139fdb56e91bfa6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:25:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=d094e1382b79c750d139fdb56e91bfa6"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</model>
+        <model_id>5094e1382b79c750d139fdb56e91bf8c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:28:42</sys_created_on>
+        <sys_id>f337e5342bb9c750d139fdb56e91bf37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:28:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=f337e5342bb9c750d139fdb56e91bf37"/>
+    <sys_hub_flow_output action="DELETE" query="model=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN6ae3163c2bf50b50d139fdb56e91bf91"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 07:43:52</sys_created_on>
+        <sys_id>6ae3163c2bf50b50d139fdb56e91bf91</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:44:57</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN9c94e1382b79c750d139fdb56e91bfff,d49425382b79c750d139fdb56e91bf03"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="DocIntel - Create a Document Task">dc85af9beb702110f2549bf12a5228d6</action_type>
+        <action_type_parent display_value="DocIntel - Create a Document Task">bea253dbeb302110f2549bf12a522840</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>dc85af9beb702110f2549bf12a5228d6</compiled_snapshot>
+        <display_text/>
+        <flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:17:00</sys_created_on>
+        <sys_id>9c94e1382b79c750d139fdb56e91bfff</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_updated_by>loan.underwriter</sys_updated_by>
+        <sys_updated_on>2026-06-28 08:40:35</sys_updated_on>
+        <ui_id>6e1fa36a-f09d-4993-afc2-b4d3ade21307</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=9c94e1382b79c750d139fdb56e91bfff"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="DocIntel - Process a Document Task">1ca82b5feb702110f2549bf12a522896</action_type>
+        <action_type_parent display_value="DocIntel - Process a Document Task">5fe85713eb702110f2549bf12a522824</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>1ca82b5feb702110f2549bf12a522896</compiled_snapshot>
+        <display_text/>
+        <flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:17:00</sys_created_on>
+        <sys_id>d49425382b79c750d139fdb56e91bf03</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_updated_by>loan.underwriter</sys_updated_by>
+        <sys_updated_on>2026-06-28 08:40:35</sys_updated_on>
+        <ui_id>62bbfafa-512d-49be-b197-e341f1b0c8cb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41TXW+bMBT9K5WfIQJC0iRvU6NIkbZVWrq+dBW62NeJNWOobdKyKP9914CyaO2kPXJ8ru/5ME8nBtyr2myN82A47jq3FWzF5jPkWTZPsMzTLE0Tmc3yZSnTDGZZtshmLGIq8PgCOWD2Dx5y4hmokJge3M+CZiJ2BN0G5HSaYyphOodYJksR58vlNAbJs7jMxRQEZuk0uZ2Mg+czjQrlGg3d43gDIfygtLBo2OrpOWINWNrm0bLV6a+j/5WroURN1Adae7Ndf2TAd00ALEqk6zmO0Odx8tsVXlsRxKQRwzePRiCpkKAdRqwCI8DXtmMrb1sCLIK4N7q7MA7K+MFlBW9O/aKl0yy62rtirnOFUEXQxq5OijEoYqxr3lZo/M3DwJFr8LCjjdy39hJirTi6ISiBElrt766xgXDfhKcyjHgo9XsBvNZtZb4OgbHLXVd9tY7EYROiCOZGp3J3qF8vuW2U6VMbD3XNQV9RESw/bBTq0OhotOhLihh4b1XZ+iD8xFr18L6qAfyoLNQYkioqaBpl9kVj66PqlZCxarLX9DGRun4lB07tzWT4dyZUI0w2hK97+BGsCul8oWtoOGz8btRLi/2fNeM8XywSGSe3EuKc5zJe5FzEKEBKmS/zkgt2jkKwdxqc+xMmmShe2hDF8BYpXGVUr4BDA6XSync/2iSZClHzIqgq6NVZUlnbvowx9mIoMSzhVjX+E9k44pjw+fk30s9jHBUEAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=d49425382b79c750d139fdb56e91bf03"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_hub_flow_variable action="DELETE" query="model=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_documentation action="DELETE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:28:42</sys_created_on>
+        <sys_id>7f37e5342bb9c750d139fdb56e91bf3b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:28:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:16:59</sys_created_on>
+        <sys_id>d094e1382b79c750d139fdb56e91bfb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:16:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:16:59</sys_created_on>
+        <sys_id>dc94e1382b79c750d139fdb56e91bfac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:16:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_hub_flow_snapshot action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=31170232000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>e0b9ab9feb702110f2549bf12a5228e6</copied_from>
+        <copied_from_name/>
+        <description>DocDataExtractor Flow Template for processing a task</description>
+        <flow_priority/>
+        <internal_name>docintel_task_processing_flow__janice__home_loan_document_extraction__process_loan_application</internal_name>
+        <label_cache>[{"name":"Created_1.table_name","label":"Trigger - Record Created➛Incident Table","reference":"incident","reference_display":"Incident","type":"table_name","base_type":"table_name","attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Incident Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"incident","column_name":"sys_id"},{"name":"6e1fa36a-f09d-4993-afc2-b4d3ade21307.task_id","label":"1 - DocIntel - Create a Document Task➛Task ID","reference_display":"Task ID","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a7335496-1038-4dd2-8efb-a38349d0513f"}}]</label_cache>
+        <master>true</master>
+        <name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">5094e1382b79c750d139fdb56e91bf8c</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4476e5302bb9c750d139fdb56e91bf3b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:44:59</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="DELETE" query="documentkey=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_variable_value action="DELETE" query="document_key=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT IN0076e5302bb9c750d139fdb56e91bf3d"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>4476e5302bb9c750d139fdb56e91bf3b</id>
+        <name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>0076e5302bb9c750d139fdb56e91bf3d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:25:10</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=0076e5302bb9c750d139fdb56e91bf3d"/>
+    <sys_hub_flow_input action="DELETE" query="model=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT IN0876e5302bb9c750d139fdb56e91bf3e,4076e5302bb9c750d139fdb56e91bf50,904729342bb9c750d139fdb56e91bf72"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">4476e5302bb9c750d139fdb56e91bf3b</model>
+        <model_id>4476e5302bb9c750d139fdb56e91bf3b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>0876e5302bb9c750d139fdb56e91bf3e</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:44:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=0876e5302bb9c750d139fdb56e91bf3e"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">4476e5302bb9c750d139fdb56e91bf3b</model>
+        <model_id>4476e5302bb9c750d139fdb56e91bf3b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>4076e5302bb9c750d139fdb56e91bf50</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:44:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=4076e5302bb9c750d139fdb56e91bf50"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">4476e5302bb9c750d139fdb56e91bf3b</model>
+        <model_id>4476e5302bb9c750d139fdb56e91bf3b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:28:43</sys_created_on>
+        <sys_id>904729342bb9c750d139fdb56e91bf72</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:28:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=904729342bb9c750d139fdb56e91bf72"/>
+    <sys_hub_flow_output action="DELETE" query="model=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT IN0476e5302bb9c750d139fdb56e91bfa7"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">4476e5302bb9c750d139fdb56e91bf3b</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>0476e5302bb9c750d139fdb56e91bfa7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:44:59</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT INc076e5302bb9c750d139fdb56e91bf66,cc76e5302bb9c750d139fdb56e91bf63"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="DocIntel - Process a Document Task">1ca82b5feb702110f2549bf12a522896</action_type>
+        <action_type_parent display_value="DocIntel - Process a Document Task">5fe85713eb702110f2549bf12a522824</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>1ca82b5feb702110f2549bf12a522896</compiled_snapshot>
+        <display_text/>
+        <flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">4476e5302bb9c750d139fdb56e91bf3b</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>c076e5302bb9c750d139fdb56e91bf66</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:25:10</sys_updated_on>
+        <ui_id>62bbfafa-512d-49be-b197-e341f1b0c8cb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41TXW+bMBT9K5WfIQJC0iRvU6NIkbZVWrq+dBW62NeJNWOobdKyKP9914CyaO2kPXJ8ru/5ME8nBtyr2myN82A47jq3FWzF5jPkWTZPsMzTLE0Tmc3yZSnTDGZZtshmLGIq8PgCOWD2Dx5y4hmokJge3M+CZiJ2BN0G5HSaYyphOodYJksR58vlNAbJs7jMxRQEZuk0uZ2Mg+czjQrlGg3d43gDIfygtLBo2OrpOWINWNrm0bLV6a+j/5WroURN1Adae7Ndf2TAd00ALEqk6zmO0Odx8tsVXlsRxKQRwzePRiCpkKAdRqwCI8DXtmMrb1sCLIK4N7q7MA7K+MFlBW9O/aKl0yy62rtirnOFUEXQxq5OijEoYqxr3lZo/M3DwJFr8LCjjdy39hJirTi6ISiBElrt766xgXDfhKcyjHgo9XsBvNZtZb4OgbHLXVd9tY7EYROiCOZGp3J3qF8vuW2U6VMbD3XNQV9RESw/bBTq0OhotOhLihh4b1XZ+iD8xFr18L6qAfyoLNQYkioqaBpl9kVj66PqlZCxarLX9DGRun4lB07tzWT4dyZUI0w2hK97+BGsCul8oWtoOGz8btRLi/2fNeM8XywSGSe3EuKc5zJe5FzEKEBKmS/zkgt2jkKwdxqc+xMmmShe2hDF8BYpXGVUr4BDA6XSync/2iSZClHzIqgq6NVZUlnbvowx9mIoMSzhVjX+E9k44pjw+fk30s9jHBUEAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=c076e5302bb9c750d139fdb56e91bf66"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="DocIntel - Create a Document Task">dc85af9beb702110f2549bf12a5228d6</action_type>
+        <action_type_parent display_value="DocIntel - Create a Document Task">bea253dbeb302110f2549bf12a522840</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>dc85af9beb702110f2549bf12a5228d6</compiled_snapshot>
+        <display_text/>
+        <flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application">4476e5302bb9c750d139fdb56e91bf3b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>cc76e5302bb9c750d139fdb56e91bf63</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:28:45</sys_updated_on>
+        <ui_id>6e1fa36a-f09d-4993-afc2-b4d3ade21307</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=cc76e5302bb9c750d139fdb56e91bf63"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_flow_variable action="DELETE" query="model=4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_documentation action="DELETE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>8876e5302bb9c750d139fdb56e91bf57</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:25:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:28:44</sys_created_on>
+        <sys_id>904729342bb9c750d139fdb56e91bf93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:28:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:10</sys_created_on>
+        <sys_id>c476e5302bb9c750d139fdb56e91bf4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 04:25:10</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_4476e5302bb9c750d139fdb56e91bf3b"/>
+    <sys_hub_flow action="DELETE">
+        <sys_id>5094e1382b79c750d139fdb56e91bf8c</sys_id>
+        <latest_snapshot>4476e5302bb9c750d139fdb56e91bf3b</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch7b-hotfix2-06-18-2026_06-19-2026_0134.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN5476e5302bb9c750d139fdb56e91bffb"/>
+    <sys_flow_trigger_plan action="DELETE">
+        <binding_strategy>com.snc.process_flow.engine.binding.Every</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"5476e5302bb9c750d139fdb56e91bffb","name":"plan","plan_signature":null}}</plan>
+        <plan_id>5094e1382b79c750d139fdb56e91bf8c</plan_id>
+        <snapshot>91e026382bf90b50d139fdb56e91bf3e</snapshot>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 04:25:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5476e5302bb9c750d139fdb56e91bffb</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 07:45:00</sys_updated_on>
+        <trigger display_value="">932416bc2bf50b50d139fdb56e91bf47</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=5094e1382b79c750d139fdb56e91bf8c"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</application>
+        <file_path/>
+        <instance_id>2c40d1dafb22929452b0f3585eefdc22</instance_id>
+        <instance_name>ven07638</instance_name>
+        <name>sys_hub_flow_5094e1382b79c750d139fdb56e91bf8c</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_hub_flow"&gt;&lt;sys_hub_flow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;false&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=12478000,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;28100&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from&gt;e0b9ab9feb702110f2549bf12a5228e6&lt;/copied_from&gt;&lt;copied_from_name&gt;Task Processing Flow Template&lt;/copied_from_name&gt;&lt;description&gt;DocDataExtractor Flow Template for processing a task&lt;/description&gt;&lt;display_name_after_preview/&gt;&lt;flow_priority/&gt;&lt;generation_source/&gt;&lt;internal_name&gt;docintel_task_processing_flow__janice__home_loan_document_extraction__process_loan_application&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.table_name","label":"Trigger - Record Created➛Incident Table","reference":"incident","reference_display":"Incident","type":"table_name","base_type":"table_name","attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Incident Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"incident","column_name":"sys_id"},{"name":"6e1fa36a-f09d-4993-afc2-b4d3ade21307.task_id","label":"1 - DocIntel - Create a Document Task➛Task ID","reference_display":"Task ID","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a7335496-1038-4dd2-8efb-a38349d0513f"}}]&lt;/label_cache&gt;&lt;master_snapshot&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/master_snapshot&gt;&lt;master_snapshot_digest/&gt;&lt;name&gt;DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;pre_compiled&gt;false&lt;/pre_compiled&gt;&lt;remote_trigger_id&gt;932416bc2bf50b50d139fdb56e91bf47&lt;/remote_trigger_id&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;show_draft_actions&gt;false&lt;/show_draft_actions&gt;&lt;show_triggered_flows&gt;false&lt;/show_triggered_flows&gt;&lt;status&gt;published&lt;/status&gt;&lt;substatus/&gt;&lt;sys_class_name&gt;sys_hub_flow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:16:59&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/sys_id&gt;&lt;sys_mod_count&gt;19&lt;/sys_mod_count&gt;&lt;sys_name&gt;DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_hub_flow_5094e1382b79c750d139fdb56e91bf8c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;alex.n&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 09:13:03&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;updation_source/&gt;&lt;version&gt;2&lt;/version&gt;&lt;version_record&gt;a32456bc2bf50b50d139fdb56e91bf83&lt;/version_record&gt;&lt;/sys_hub_flow&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_flow_record_trigger action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition table="x_kest_ai_powere_3_loan_application"&gt;^EQ&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;name/&gt;&lt;on_delete&gt;false&lt;/on_delete&gt;&lt;on_insert&gt;true&lt;/on_insert&gt;&lt;on_update&gt;true&lt;/on_update&gt;&lt;published_version/&gt;&lt;run_flow_in&gt;background&lt;/run_flow_in&gt;&lt;run_on_extended&gt;false&lt;/run_on_extended&gt;&lt;run_when_setting&gt;both&lt;/run_when_setting&gt;&lt;run_when_user_list/&gt;&lt;run_when_user_setting&gt;any&lt;/run_when_user_setting&gt;&lt;sys_class_name&gt;sys_flow_record_trigger&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 07:45:00&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;932416bc2bf50b50d139fdb56e91bf47&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:45:00&lt;/sys_updated_on&gt;&lt;table&gt;x_kest_ai_powere_3_loan_application&lt;/table&gt;&lt;trigger_definition/&gt;&lt;/sys_flow_record_trigger&gt;&lt;sys_trigger_runner_mapping action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;data&gt;{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}&lt;/data&gt;&lt;identifier&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/identifier&gt;&lt;runner&gt;FDTriggerRunner&lt;/runner&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 07:45:00&lt;/sys_created_on&gt;&lt;sys_id&gt;572416bc2bf50b50d139fdb56e91bf48&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:45:00&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;932416bc2bf50b50d139fdb56e91bf47&lt;/trigger&gt;&lt;/sys_trigger_runner_mapping&gt;&lt;sys_trigger_runner_mapping action="delete_multiple" query="identifier=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN572416bc2bf50b50d139fdb56e91bf48"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN5094e1382b79c750d139fdb56e91bf9a"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/id&gt;&lt;name&gt;DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application&lt;/name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:16:59&lt;/sys_created_on&gt;&lt;sys_id&gt;5094e1382b79c750d139fdb56e91bf9a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:16:59&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=5094e1382b79c750d139fdb56e91bf9a"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN5494e1382b79c750d139fdb56e91bfae,d094e1382b79c750d139fdb56e91bfa6,f337e5342bb9c750d139fdb56e91bf37"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/model&gt;&lt;model_id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:16:59&lt;/sys_created_on&gt;&lt;sys_id&gt;5494e1382b79c750d139fdb56e91bfae&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:25:09&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5494e1382b79c750d139fdb56e91bfae"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/model&gt;&lt;model_id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:16:59&lt;/sys_created_on&gt;&lt;sys_id&gt;d094e1382b79c750d139fdb56e91bfa6&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:25:09&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d094e1382b79c750d139fdb56e91bfa6"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;changed_fields&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value="String"&gt;string&lt;/internal_type&gt;&lt;label&gt;Changed Fields&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;4000&lt;/max_length&gt;&lt;model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/model&gt;&lt;model_id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:28:42&lt;/sys_created_on&gt;&lt;sys_id&gt;f337e5342bb9c750d139fdb56e91bf37&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:28:42&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f337e5342bb9c750d139fdb56e91bf37"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN6ae3163c2bf50b50d139fdb56e91bf91"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created or Updated&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 07:43:52&lt;/sys_created_on&gt;&lt;sys_id&gt;6ae3163c2bf50b50d139fdb56e91bf91&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:44:57&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created or Updated"&gt;a45d9180c32222002841b63b12d3aea7&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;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&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create_or_update&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN9c94e1382b79c750d139fdb56e91bfff,d49425382b79c750d139fdb56e91bf03"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="DocIntel - Create a Document Task"&gt;dc85af9beb702110f2549bf12a5228d6&lt;/action_type&gt;&lt;action_type_parent display_value="DocIntel - Create a Document Task"&gt;bea253dbeb302110f2549bf12a522840&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;dc85af9beb702110f2549bf12a5228d6&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:17:00&lt;/sys_created_on&gt;&lt;sys_id&gt;9c94e1382b79c750d139fdb56e91bfff&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_updated_by&gt;loan.underwriter&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 08:40:35&lt;/sys_updated_on&gt;&lt;ui_id&gt;6e1fa36a-f09d-4993-afc2-b4d3ade21307&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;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&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=9c94e1382b79c750d139fdb56e91bfff"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="DocIntel - Process a Document Task"&gt;1ca82b5feb702110f2549bf12a522896&lt;/action_type&gt;&lt;action_type_parent display_value="DocIntel - Process a Document Task"&gt;5fe85713eb702110f2549bf12a522824&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;1ca82b5feb702110f2549bf12a522896&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;2&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:17:00&lt;/sys_created_on&gt;&lt;sys_id&gt;d49425382b79c750d139fdb56e91bf03&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_updated_by&gt;loan.underwriter&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 08:40:35&lt;/sys_updated_on&gt;&lt;ui_id&gt;62bbfafa-512d-49be-b197-e341f1b0c8cb&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/41TXW+bMBT9K5WfIQJC0iRvU6NIkbZVWrq+dBW62NeJNWOobdKyKP9914CyaO2kPXJ8ru/5ME8nBtyr2myN82A47jq3FWzF5jPkWTZPsMzTLE0Tmc3yZSnTDGZZtshmLGIq8PgCOWD2Dx5y4hmokJge3M+CZiJ2BN0G5HSaYyphOodYJksR58vlNAbJs7jMxRQEZuk0uZ2Mg+czjQrlGg3d43gDIfygtLBo2OrpOWINWNrm0bLV6a+j/5WroURN1Adae7Ndf2TAd00ALEqk6zmO0Odx8tsVXlsRxKQRwzePRiCpkKAdRqwCI8DXtmMrb1sCLIK4N7q7MA7K+MFlBW9O/aKl0yy62rtirnOFUEXQxq5OijEoYqxr3lZo/M3DwJFr8LCjjdy39hJirTi6ISiBElrt766xgXDfhKcyjHgo9XsBvNZtZb4OgbHLXVd9tY7EYROiCOZGp3J3qF8vuW2U6VMbD3XNQV9RESw/bBTq0OhotOhLihh4b1XZ+iD8xFr18L6qAfyoLNQYkioqaBpl9kVj66PqlZCxarLX9DGRun4lB07tzWT4dyZUI0w2hK97+BGsCul8oWtoOGz8btRLi/2fNeM8XywSGSe3EuKc5zJe5FzEKEBKmS/zkgt2jkKwdxqc+xMmmShe2hDF8BYpXGVUr4BDA6XSync/2iSZClHzIqgq6NVZUlnbvowx9mIoMSzhVjX+E9k44pjw+fk30s9jHBUEAAA=&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=d49425382b79c750d139fdb56e91bf03"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;changed_fields&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Changed Fields&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:28:42&lt;/sys_created_on&gt;&lt;sys_id&gt;7f37e5342bb9c750d139fdb56e91bf3b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:28:42&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:16:59&lt;/sys_created_on&gt;&lt;sys_id&gt;d094e1382b79c750d139fdb56e91bfb2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:16:59&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:16:59&lt;/sys_created_on&gt;&lt;sys_id&gt;dc94e1382b79c750d139fdb56e91bfac&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:16:59&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;sys_hub_flow_snapshot action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=31170232000,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;28100&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from&gt;e0b9ab9feb702110f2549bf12a5228e6&lt;/copied_from&gt;&lt;copied_from_name/&gt;&lt;description&gt;DocDataExtractor Flow Template for processing a task&lt;/description&gt;&lt;flow_priority/&gt;&lt;internal_name&gt;docintel_task_processing_flow__janice__home_loan_document_extraction__process_loan_application&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.table_name","label":"Trigger - Record Created➛Incident Table","reference":"incident","reference_display":"Incident","type":"table_name","base_type":"table_name","attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Incident Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"incident","column_name":"sys_id"},{"name":"6e1fa36a-f09d-4993-afc2-b4d3ade21307.task_id","label":"1 - DocIntel - Create a Document Task➛Task ID","reference_display":"Task ID","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a7335496-1038-4dd2-8efb-a38349d0513f"}}]&lt;/label_cache&gt;&lt;master&gt;true&lt;/master&gt;&lt;name&gt;DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;parent_flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/parent_flow&gt;&lt;remote_trigger_id/&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;status&gt;published&lt;/status&gt;&lt;sys_class_name&gt;sys_hub_flow_snapshot&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:44:59&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow_snapshot&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT IN0076e5302bb9c750d139fdb56e91bf3d"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/id&gt;&lt;name&gt;DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application&lt;/name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;0076e5302bb9c750d139fdb56e91bf3d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:25:10&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=0076e5302bb9c750d139fdb56e91bf3d"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT IN0876e5302bb9c750d139fdb56e91bf3e,4076e5302bb9c750d139fdb56e91bf50,904729342bb9c750d139fdb56e91bf72"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/model&gt;&lt;model_id&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;0876e5302bb9c750d139fdb56e91bf3e&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:44:59&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0876e5302bb9c750d139fdb56e91bf3e"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/model&gt;&lt;model_id&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;4076e5302bb9c750d139fdb56e91bf50&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:44:59&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4076e5302bb9c750d139fdb56e91bf50"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;changed_fields&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value="String"&gt;string&lt;/internal_type&gt;&lt;label&gt;Changed Fields&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;4000&lt;/max_length&gt;&lt;model display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/model&gt;&lt;model_id&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:28:43&lt;/sys_created_on&gt;&lt;sys_id&gt;904729342bb9c750d139fdb56e91bf72&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:28:44&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=904729342bb9c750d139fdb56e91bf72"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT IN0476e5302bb9c750d139fdb56e91bfa7"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created or Updated&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;0476e5302bb9c750d139fdb56e91bfa7&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:44:59&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created or Updated"&gt;a45d9180c32222002841b63b12d3aea7&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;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&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create_or_update&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=4476e5302bb9c750d139fdb56e91bf3b^sys_idNOT INc076e5302bb9c750d139fdb56e91bf66,cc76e5302bb9c750d139fdb56e91bf63"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="DocIntel - Process a Document Task"&gt;1ca82b5feb702110f2549bf12a522896&lt;/action_type&gt;&lt;action_type_parent display_value="DocIntel - Process a Document Task"&gt;5fe85713eb702110f2549bf12a522824&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;1ca82b5feb702110f2549bf12a522896&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;2&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;c076e5302bb9c750d139fdb56e91bf66&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:25:10&lt;/sys_updated_on&gt;&lt;ui_id&gt;62bbfafa-512d-49be-b197-e341f1b0c8cb&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/41TXW+bMBT9K5WfIQJC0iRvU6NIkbZVWrq+dBW62NeJNWOobdKyKP9914CyaO2kPXJ8ru/5ME8nBtyr2myN82A47jq3FWzF5jPkWTZPsMzTLE0Tmc3yZSnTDGZZtshmLGIq8PgCOWD2Dx5y4hmokJge3M+CZiJ2BN0G5HSaYyphOodYJksR58vlNAbJs7jMxRQEZuk0uZ2Mg+czjQrlGg3d43gDIfygtLBo2OrpOWINWNrm0bLV6a+j/5WroURN1Adae7Ndf2TAd00ALEqk6zmO0Odx8tsVXlsRxKQRwzePRiCpkKAdRqwCI8DXtmMrb1sCLIK4N7q7MA7K+MFlBW9O/aKl0yy62rtirnOFUEXQxq5OijEoYqxr3lZo/M3DwJFr8LCjjdy39hJirTi6ISiBElrt766xgXDfhKcyjHgo9XsBvNZtZb4OgbHLXVd9tY7EYROiCOZGp3J3qF8vuW2U6VMbD3XNQV9RESw/bBTq0OhotOhLihh4b1XZ+iD8xFr18L6qAfyoLNQYkioqaBpl9kVj66PqlZCxarLX9DGRun4lB07tzWT4dyZUI0w2hK97+BGsCul8oWtoOGz8btRLi/2fNeM8XywSGSe3EuKc5zJe5FzEKEBKmS/zkgt2jkKwdxqc+xMmmShe2hDF8BYpXGVUr4BDA6XSync/2iSZClHzIqgq6NVZUlnbvowx9mIoMSzhVjX+E9k44pjw+fk30s9jHBUEAAA=&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=c076e5302bb9c750d139fdb56e91bf66"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="DocIntel - Create a Document Task"&gt;dc85af9beb702110f2549bf12a5228d6&lt;/action_type&gt;&lt;action_type_parent display_value="DocIntel - Create a Document Task"&gt;bea253dbeb302110f2549bf12a522840&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;dc85af9beb702110f2549bf12a5228d6&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application"&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;cc76e5302bb9c750d139fdb56e91bf63&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:28:45&lt;/sys_updated_on&gt;&lt;ui_id&gt;6e1fa36a-f09d-4993-afc2-b4d3ade21307&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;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&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=cc76e5302bb9c750d139fdb56e91bf63"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;8876e5302bb9c750d139fdb56e91bf57&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:25:10&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;changed_fields&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Changed Fields&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:28:44&lt;/sys_created_on&gt;&lt;sys_id&gt;904729342bb9c750d139fdb56e91bf93&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:28:44&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:10&lt;/sys_created_on&gt;&lt;sys_id&gt;c476e5302bb9c750d139fdb56e91bf4c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 04:25:10&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4476e5302bb9c750d139fdb56e91bf3b"/&gt;&lt;sys_hub_flow action="UPDATE"&gt;&lt;sys_id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/sys_id&gt;&lt;latest_snapshot&gt;4476e5302bb9c750d139fdb56e91bf3b&lt;/latest_snapshot&gt;&lt;compiler_build&gt;glide-zurich-07-01-2025__patch7b-hotfix2-06-18-2026_06-19-2026_0134.zip&lt;/compiler_build&gt;&lt;version_record/&gt;&lt;/sys_hub_flow&gt;&lt;sys_flow_trigger_plan action="delete_multiple" query="plan_id=5094e1382b79c750d139fdb56e91bf8c^sys_idNOT IN5476e5302bb9c750d139fdb56e91bffb"/&gt;&lt;sys_flow_trigger_plan action="INSERT_OR_UPDATE"&gt;&lt;binding_strategy&gt;com.snc.process_flow.engine.binding.Every&lt;/binding_strategy&gt;&lt;plan&gt;{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"5476e5302bb9c750d139fdb56e91bffb","name":"plan","plan_signature":null}}&lt;/plan&gt;&lt;plan_id&gt;5094e1382b79c750d139fdb56e91bf8c&lt;/plan_id&gt;&lt;snapshot&gt;91e026382bf90b50d139fdb56e91bf3e&lt;/snapshot&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-28 04:25:11&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;5476e5302bb9c750d139fdb56e91bffb&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-28 07:45:00&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;932416bc2bf50b50d139fdb56e91bf47&lt;/trigger&gt;&lt;/sys_flow_trigger_plan&gt;&lt;sys_flow_subflow_plan action="delete_multiple" query="plan_id=5094e1382b79c750d139fdb56e91bf8c"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-705016390</payload_hash>
+        <record_name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</record_name>
+        <reverted_from/>
+        <source>3c8a807b2be90710d139fdb56e91bfc4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>alex.n</sys_created_by>
+        <sys_created_on>2026-06-28 09:13:03</sys_created_on>
+        <sys_id>41582efc2b7d0b50d139fdb56e91bf6a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f0d80f7f00000001</sys_recorded_at>
+        <sys_updated_by>alex.n</sys_updated_by>
+        <sys_updated_on>2026-06-28 09:13:03</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>8d582efc107d0b5045c3d1fa1297f768</update_guid>
+        <update_guid_history>8d582efc107d0b5045c3d1fa1297f768:-705016390,d32416bc9df50b50c2df9783819994e4:-375946884,762492bcd2f50b503c2c34afbb306849:1029589375,162412bc77f50b50f481f246d80df3ad:1450182945,a3e3167c1bfdc750a66911276757622d:438476420,3c11dafc71bdc75032e73d50f529e4ce:-477705450,fb01167c7ab50b503f774fa8dc648fb0:1701242321,8301d27cadb50b5067dfe3e18721aa29:-794042283,384769342ab9c750cdea92385125b7db:-720597758,0c47e53420b9c750f70286abad6888fd:-12999282,e337a534e0b9c7508df14341191c95c1:836165957,14272df053b9c75080d16a2d5eeb9505:-1236678700,ae07697855f1c750ae618b1323abd569:195548740,98762930e4b9c75006fb2b028eeb021d:502124192,3b66e530eab9c7502f4a2164eefab602:-940131181,a49425384b79c7501b626a1fa1e53e4c:1786694658,1494e138e279c75038b179025c0a46a2:-1397095933</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>alex.n</sys_created_by>
+        <sys_created_on>2026-06-28 09:18:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>96084c9c222e4e6881f0789af3fd3990</sys_id>
+        <sys_metadata>5094e1382b79c750d139fdb56e91bf8c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DocIntel Task Processing Flow - Janice - Home Loan Document Extraction - Process Loan Application</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_scope_delete display_value="">076ff8ec354143348178c164198c9510</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_5094e1382b79c750d139fdb56e91bf8c</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_5094e1382b79c750d139fdb56e91bf8c">41582efc2b7d0b50d139fdb56e91bf6a</sys_update_version>
+        <sys_updated_by>alex.n</sys_updated_by>
+        <sys_updated_on>2026-06-28 09:18:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

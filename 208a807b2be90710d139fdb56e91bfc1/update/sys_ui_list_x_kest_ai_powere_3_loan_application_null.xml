@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_kest_ai_powere_3_loan_application" version="2" view="">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>ai_category</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>fc499c68937943503be8a14958373ccc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>ai_confidence</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>7c499c68937943503be8a14958373ccd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>ai_missing_information</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>f0499c68937943503be8a14958373cce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>ai_recommendation</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>78499c68937943503be8a14958373cce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>ai_risk_notes</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>fc499c68937943503be8a14958373cce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>ai_summary</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>74499c68937943503be8a14958373ccf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>annual_income</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>f8499c68937943503be8a14958373ccf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>approval_status</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>70499c68937943503be8a14958373cd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>assigned_reviewer</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>f4499c68937943503be8a14958373cd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>bank_balance</element>
+            <list_id display_value="x_kest_ai_powere_3_loan_application" element="NULL" name="x_kest_ai_powere_3_loan_application" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b4491868937943503be8a14958373cc4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_id>7c499c68937943503be8a14958373cd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_kest_ai_powere_3_loan_application</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:09:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b4491868937943503be8a14958373cc4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_kest_ai_powere_3_loan_application</sys_name>
+            <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+            <sys_update_name>sys_ui_list_x_kest_ai_powere_3_loan_application_null</sys_update_name>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:09:30</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

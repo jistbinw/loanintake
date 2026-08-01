@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>POST</http_method>
+        <name>Submit Application</name>
+        <operation_script><![CDATA[(function process(request, response) {
+
+    var TABLE = "x_kest_ai_powere_3_loan_application";
+    var body = request.body.data || {};
+
+    if (!body.title || !body.description) {
+        response.setStatus(400);
+        response.setBody({
+            success: false,
+            error: "title and description are required"
+        });
+        return;
+    }
+
+    var gr = new GlideRecord(TABLE);
+    gr.initialize();
+
+    gr.setValue("title", String(body.title));
+    gr.setValue("description", String(body.description));
+    gr.setValue("source", String(body.source || "External Portal"));
+    gr.setValue("status", "Submitted");
+
+    if (body.full_name)
+        gr.setValue("full_name", String(body.full_name));
+
+    if (body.email)
+        gr.setValue("email", String(body.email));
+
+    if (body.phone_number)
+        gr.setValue("phone_number", String(body.phone_number));
+
+    if (body.date_of_birth)
+        gr.setValue("date_of_birth", String(body.date_of_birth));
+
+    if (body.loan_type)
+        gr.setValue("loan_type", String(body.loan_type));
+
+    if (body.requested_loan_amount)
+        gr.setValue("requested_loan_amount", String(body.requested_loan_amount));
+
+    if (body.property_address)
+        gr.setValue("property_address", String(body.property_address));
+
+    var sysId = gr.insert();
+
+    if (!sysId) {
+        response.setStatus(500);
+        response.setBody({
+            success: false,
+            error: "Record was not created"
+        });
+        return;
+    }
+
+    gr.get(sysId);
+
+    response.setStatus(201);
+    response.setBody({
+        success: true,
+        sys_id: String(sysId),
+        record_number: gr.isValidField("number") ? gr.getDisplayValue("number") : String(sysId),
+        title: gr.getValue("title"),
+        status: gr.getDisplayValue("status"),
+        message: "Record created successfully."
+    });
+
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_kest_ai_powere_3/ai_powered_loan_application_api/submit</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/submit</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-29 18:08:43</sys_created_on>
+        <sys_id>47da295593fdcf503be8a14958373cd3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Submit Application</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_ws_operation_47da295593fdcf503be8a14958373cd3</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-30 09:23:42</sys_updated_on>
+        <web_service_definition display_value="AI Powered Loan Application API">a434cb0993b14f503be8a14958373c67</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

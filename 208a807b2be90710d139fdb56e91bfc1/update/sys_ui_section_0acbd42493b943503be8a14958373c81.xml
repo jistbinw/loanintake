@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="AI Processing Results" section_id="0acbd42493b943503be8a14958373c81" sys_domain="global" table="x_kest_ai_powere_3_loan_application" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_category</element>
+            <position>0</position>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:21:55</sys_created_on>
+            <sys_id>3e1c186493b943503be8a14958373caa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="AI Processing Results" display_value="AI Processing Results" name="x_kest_ai_powere_3_loan_application" sys_domain="global" view="Default view">0acbd42493b943503be8a14958373c81</sys_ui_section>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:21:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_confidence</element>
+            <position>1</position>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:21:55</sys_created_on>
+            <sys_id>ba1c186493b943503be8a14958373cab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="AI Processing Results" display_value="AI Processing Results" name="x_kest_ai_powere_3_loan_application" sys_domain="global" view="Default view">0acbd42493b943503be8a14958373c81</sys_ui_section>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:21:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_recommendation</element>
+            <position>2</position>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:21:55</sys_created_on>
+            <sys_id>3a1c186493b943503be8a14958373cac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="AI Processing Results" display_value="AI Processing Results" name="x_kest_ai_powere_3_loan_application" sys_domain="global" view="Default view">0acbd42493b943503be8a14958373c81</sys_ui_section>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:21:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_missing_information</element>
+            <position>3</position>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:21:55</sys_created_on>
+            <sys_id>761c586493b943503be8a14958373c1d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="AI Processing Results" display_value="AI Processing Results" name="x_kest_ai_powere_3_loan_application" sys_domain="global" view="Default view">0acbd42493b943503be8a14958373c81</sys_ui_section>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:21:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_summary</element>
+            <position>4</position>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:21:55</sys_created_on>
+            <sys_id>f21c586493b943503be8a14958373c1e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="AI Processing Results" display_value="AI Processing Results" name="x_kest_ai_powere_3_loan_application" sys_domain="global" view="Default view">0acbd42493b943503be8a14958373c81</sys_ui_section>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:21:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_risk_notes</element>
+            <position>5</position>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:21:55</sys_created_on>
+            <sys_id>721c586493b943503be8a14958373c1f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="AI Processing Results" display_value="AI Processing Results" name="x_kest_ai_powere_3_loan_application" sys_domain="global" view="Default view">0acbd42493b943503be8a14958373c81</sys_ui_section>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:21:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>AI Processing Results</caption>
+            <header>false</header>
+            <name>x_kest_ai_powere_3_loan_application</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>janice.enwefa</sys_created_by>
+            <sys_created_on>2026-06-27 04:20:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0acbd42493b943503be8a14958373c81</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_kest_ai_powere_3_loan_application</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+            <sys_update_name>sys_ui_section_0acbd42493b943503be8a14958373c81</sys_update_name>
+            <sys_updated_by>janice.enwefa</sys_updated_by>
+            <sys_updated_on>2026-06-27 04:20:31</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

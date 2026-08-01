@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_di_key">
+    <sys_di_key action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_details/>
+        <description>Find the down payment amount listed in the loan application. This may appear as down payment, borrower contribution, cash to close, or funds toward purchase. Return the amount exactly as shown, including dollar signs or commas if present.</description>
+        <display_name>Down Payment Amount</display_name>
+        <group_index>0</group_index>
+        <key_config/>
+        <key_group/>
+        <mandatory>true</mandatory>
+        <metadata>{"hybridFieldType":"Field","key_prediction_type":"extraction"}</metadata>
+        <name>Down Payment Amount</name>
+        <order>2</order>
+        <prediction_method/>
+        <stp_threshold/>
+        <synonym/>
+        <sys_class_name>sys_di_key</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-28 08:10:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>8c1a9eb42b790b50d139fdb56e91bf18</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Down Payment Amount</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_di_key_8c1a9eb42b790b50d139fdb56e91bf18</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-28 09:57:35</sys_updated_on>
+        <target_field>down_payment_amount</target_field>
+        <target_table>x_kest_ai_powere_3_loan_application</target_table>
+        <task_definition display_value="Mortgage Loan Application Extraction">e8c892342b790b50d139fdb56e91bf00</task_definition>
+        <total_used_positive_samples>0</total_used_positive_samples>
+        <type>Text</type>
+    </sys_di_key>
+</record_update>

@@ -8,7 +8,7 @@
         <billable>false</billable>
         <can_cancel>false</can_cancel>
         <category display_value="Application and Account Access">22555319db0150104327198d1396195c</category>
-        <cc_render_type/>
+        <cc_render_type>web</cc_render_type>
         <checked_out>false</checked_out>
         <cost>0</cost>
         <create_universal_request>false</create_universal_request>
@@ -111,7 +111,7 @@ current.source = 'ServiceNow';]]></script>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>6</version>
+        <version>7</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>

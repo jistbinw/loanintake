@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="03aa00bb2be90710d139fdb56e91bfac" label="Loan Application" max_length="40" name="x_kest_ai_powere_3_loan_application" type="collection">
+        <element label="AI Category" max_length="255" name="ai_category" type="string"/>
+        <element label="AI Confidence" max_length="40" name="ai_confidence" type="integer"/>
+        <element label="AI Missing Information" max_length="4000" name="ai_missing_information" type="string"/>
+        <element choice="1" label="AI Recommendation" max_length="40" name="ai_recommendation" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Recommend Approval Review" sequence="0" value="recommend_approval_review"/>
+                <element inactive_on_update="false" label="Recommend Denial Review" sequence="1" value="recommend_denial_review"/>
+                <element inactive_on_update="false" label="Further Review Required" sequence="2" value="further_review_required"/>
+                <element inactive_on_update="false" label="Needs More Information" sequence="3" value="needs_more_information"/>
+            </choice>
+        </element>
+        <element label="AI Risk Notes" max_length="4000" name="ai_risk_notes" type="string"/>
+        <element label="AI Summary" max_length="4000" name="ai_summary" type="string"/>
+        <element label="Annual Income" max_length="38" name="annual_income" type="string"/>
+        <element choice="1" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved" sequence="0" value="approved"/>
+                <element inactive_on_update="false" label="Denied" sequence="1" value="Denied"/>
+                <element inactive_on_update="false" label="Needs More Info" sequence="2" value="Needs More Info"/>
+            </choice>
+        </element>
+        <element label="Assigned Reviewer" max_length="32" name="assigned_reviewer" reference="sys_user" type="reference"/>
+        <element label="Bank Balance" max_length="38" name="bank_balance" type="string"/>
+        <element label="Citizenship" max_length="40" name="citizenship" type="string"/>
+        <element label="Date of Birth" max_length="40" name="date_of_birth" type="string"/>
+        <element label="Description" max_length="4000" name="description" type="string"/>
+        <element label="Document Attached" max_length="40" name="document_attached" type="boolean"/>
+        <element label="Down Payment Amount" max_length="38" name="down_payment_amount" type="string"/>
+        <element label="Email" max_length="40" name="email" type="string"/>
+        <element label="Employer Name" max_length="255" name="employer_name" type="string"/>
+        <element label="Employment Length" max_length="40" name="employment_length" type="string"/>
+        <element label="Full Name" max_length="40" name="full_name" type="string"/>
+        <element label="Job Title" max_length="255" name="job_title" type="string"/>
+        <element choice="1" label="Loan Type" max_length="40" name="loan_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Home Purchase" sequence="0" value="home_purchase"/>
+                <element inactive_on_update="false" label="VA Loan" sequence="1" value="va_loan"/>
+                <element inactive_on_update="false" label="FHA" sequence="2" value="fha"/>
+                <element inactive_on_update="false" label="Refinance" sequence="3" value="refinance"/>
+                <element inactive_on_update="false" label="Conventional" sequence="4" value="conventional"/>
+            </choice>
+        </element>
+        <element label="Phone Number" max_length="40" name="phone_number" type="string"/>
+        <element label="Property Address" max_length="500" name="property_address" type="string"/>
+        <element label="Requested Loan Amount" max_length="38" name="requested_loan_amount" type="currency"/>
+        <element label="Reviewer Notes" max_length="4000" name="reviewer_notes" type="string"/>
+        <element label="Review Date" max_length="40" name="review_date" type="glide_date_time"/>
+        <element choice="1" label="Source" max_length="40" name="source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ServiceNow" sequence="0" value="ServiceNow"/>
+                <element inactive_on_update="false" label="Portal" sequence="1" value="Portal"/>
+                <element inactive_on_update="false" label="API" sequence="2" value="API"/>
+            </choice>
+        </element>
+        <element label="Application Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Submitted" sequence="0" value="Submitted"/>
+                <element inactive_on_update="false" label="Processing" sequence="1" value="Processing"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="Completed"/>
+                <element inactive_on_update="false" label="Ready for Manual Review" sequence="3" value="Ready for Manual Review"/>
+                <element inactive_on_update="false" label="Under Review" sequence="4" value="Under Review"/>
+            </choice>
+        </element>
+        <element label="Tax Year Reviewed" max_length="40" name="tax_year_reviewed" type="integer"/>
+        <element label="Title" max_length="255" name="title" type="string"/>
+        <index name="index">
+            <element name="assigned_reviewer"/>
+        </index>
+    </element>
+</database>

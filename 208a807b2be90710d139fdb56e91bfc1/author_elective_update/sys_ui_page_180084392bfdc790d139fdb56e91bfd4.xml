@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="DELETE">
+        <category>general</category>
+        <client_script/>
+        <description>Loan application intake page for AI-powered mortgage processing.</description>
+        <direct>true</direct>
+        <endpoint>x_kest_ai_powere_3_loan_application_intake.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly xmlns:j="jelly:core" xmlns:g="glide" trim="false">
+
+<g:ui_form>
+
+<input type="hidden" name="sysparm_action" value="submit_loan_application" />
+
+<style type="text/css">
+    .loan-page {
+        max-width: 850px;
+        margin: 30px auto;
+        padding: 28px;
+        background: #ffffff;
+        border: 1px solid #d9dde2;
+        border-radius: 10px;
+        font-family: Arial, sans-serif;
+    }
+
+    .loan-header {
+        border-bottom: 1px solid #d9dde2;
+        margin-bottom: 24px;
+        padding-bottom: 16px;
+    }
+
+    .loan-header h1 {
+        margin: 0;
+        font-size: 26px;
+        color: #1f2933;
+    }
+
+    .loan-header p {
+        margin-top: 8px;
+        color: #52606d;
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 18px;
+        font-weight: bold;
+        margin-top: 24px;
+        margin-bottom: 12px;
+        color: #1f2933;
+    }
+
+    .form-row {
+        margin-bottom: 16px;
+    }
+
+    .form-row label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 6px;
+        color: #323f4b;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 9px;
+        border: 1px solid #b8c2cc;
+        border-radius: 5px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    textarea.form-control {
+        min-height: 90px;
+    }
+
+    .help-text {
+        color: #6b7280;
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .submit-area {
+        margin-top: 28px;
+        padding-top: 18px;
+        border-top: 1px solid #d9dde2;
+    }
+</style>
+
+<div class="loan-page">
+
+    <div class="loan-header">
+        <h1>AI-Powered Loan Application Intake</h1>
+        <p>
+            Submit a mortgage application for AI-assisted document review, missing information detection,
+            and underwriter processing.
+        </p>
+    </div>
+
+    <div class="section-title">Application Summary</div>
+
+    <div class="form-row">
+        <label for="title">Title</label>
+        <input class="form-control" type="text" id="title" name="title" required="required" />
+        <div class="help-text">Example: Mortgage Application - API Test Applicant</div>
+    </div>
+
+    <div class="form-row">
+        <label for="description">Description</label>
+        <textarea class="form-control" id="description" name="description" required="required"></textarea>
+        <div class="help-text">Briefly describe the loan request.</div>
+    </div>
+
+    <div class="section-title">Applicant Information</div>
+
+    <div class="form-row">
+        <label for="full_name">Full Name</label>
+        <input class="form-control" type="text" id="full_name" name="full_name" />
+    </div>
+
+    <div class="form-row">
+        <label for="email">Email</label>
+        <input class="form-control" type="email" id="email" name="email" />
+    </div>
+
+    <div class="form-row">
+        <label for="phone_number">Phone Number</label>
+        <input class="form-control" type="text" id="phone_number" name="phone_number" />
+    </div>
+
+    <div class="form-row">
+        <label for="date_of_birth">Date of Birth</label>
+        <input class="form-control" type="date" id="date_of_birth" name="date_of_birth" />
+    </div>
+
+    <div class="section-title">Loan Details</div>
+
+    <div class="form-row">
+        <label for="loan_type">Loan Type</label>
+        <select class="form-control" id="loan_type" name="loan_type">
+            <option value="">-- Select Loan Type --</option>
+            <option value="Home Purchase">Home Purchase</option>
+            <option value="Refinance">Refinance</option>
+            <option value="FHA">FHA</option>
+            <option value="VA">VA</option>
+            <option value="Conventional">Conventional</option>
+        </select>
+    </div>
+
+    <div class="form-row">
+        <label for="requested_loan_amount">Requested Loan Amount</label>
+        <input class="form-control" type="number" id="requested_loan_amount" name="requested_loan_amount" />
+        <div class="help-text">Enter numbers only. Example: 300000</div>
+    </div>
+
+    <div class="form-row">
+        <label for="property_address">Property Address</label>
+        <textarea class="form-control" id="property_address" name="property_address"></textarea>
+    </div>
+
+    <div class="submit-area">
+        <button type="submit" class="btn btn-primary">
+            Submit Loan Application
+        </button>
+    </div>
+
+</div>
+
+</g:ui_form>
+
+</j:jelly>]]></html>
+        <name>loan_application_intake</name>
+        <processing_script><![CDATA[(function processLoanApplicationPage() {
+
+    var actionName = request.getParameter("sysparm_action");
+
+    if (actionName != "submit_loan_application") {
+        return;
+    }
+
+    var TABLE = "x_kest_ai_powere_3_loan_application";
+
+    var title = request.getParameter("title") || "";
+    var description = request.getParameter("description") || "";
+
+    if (!title || !description) {
+        gs.addErrorMessage("Title and Description are required.");
+        return;
+    }
+
+    var gr = new GlideRecord(TABLE);
+    gr.initialize();
+
+    gr.setValue("title", String(title));
+    gr.setValue("description", String(description));
+
+    gr.setValue("status", "Submitted");
+    gr.setValue("source", "ServiceNow");
+
+    var fullName = request.getParameter("full_name") || "";
+    var email = request.getParameter("email") || "";
+    var phoneNumber = request.getParameter("phone_number") || "";
+    var dateOfBirth = request.getParameter("date_of_birth") || "";
+    var loanType = request.getParameter("loan_type") || "";
+    var requestedLoanAmount = request.getParameter("requested_loan_amount") || "";
+    var propertyAddress = request.getParameter("property_address") || "";
+
+    if (fullName) {
+        gr.setValue("full_name", String(fullName));
+    }
+
+    if (email) {
+        gr.setValue("email", String(email));
+    }
+
+    if (phoneNumber) {
+        gr.setValue("phone_number", String(phoneNumber));
+    }
+
+    if (dateOfBirth) {
+        gr.setValue("date_of_birth", String(dateOfBirth));
+    }
+
+    if (loanType) {
+        gr.setValue("loan_type", String(loanType));
+    }
+
+    if (requestedLoanAmount) {
+        gr.setValue("requested_loan_amount", String(requestedLoanAmount));
+    }
+
+    if (propertyAddress) {
+        gr.setValue("property_address", String(propertyAddress));
+    }
+
+    var sysId = gr.insert();
+
+    if (!sysId) {
+        gs.addErrorMessage("The loan application could not be created.");
+        return;
+    }
+
+    gs.addInfoMessage("Loan application created successfully.");
+
+    response.sendRedirect("/" + TABLE + ".do?sys_id=" + sysId);
+
+})();]]></processing_script>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-30 23:50:36</sys_created_on>
+        <sys_id>180084392bfdc790d139fdb56e91bfd4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>loan_application_intake</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_ui_page_180084392bfdc790d139fdb56e91bfd4</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-30 23:50:36</sys_updated_on>
+    </sys_ui_page>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</application>
+        <file_path/>
+        <instance_id>2c40d1dafb22929452b0f3585eefdc22</instance_id>
+        <instance_name>ven07638</instance_name>
+        <name>sys_ui_page_180084392bfdc790d139fdb56e91bfd4</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ui_page"&gt;&lt;sys_ui_page action="INSERT_OR_UPDATE"&gt;&lt;category&gt;general&lt;/category&gt;&lt;client_script/&gt;&lt;description&gt;Loan application intake page for AI-powered mortgage processing.&lt;/description&gt;&lt;direct&gt;true&lt;/direct&gt;&lt;endpoint&gt;x_kest_ai_powere_3_loan_application_intake.do&lt;/endpoint&gt;&lt;html&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="utf-8" ?&gt;
+&lt;j:jelly xmlns:j="jelly:core" xmlns:g="glide" trim="false"&gt;
+
+&lt;g:ui_form&gt;
+
+&lt;input type="hidden" name="sysparm_action" value="submit_loan_application" /&gt;
+
+&lt;style type="text/css"&gt;
+    .loan-page {
+        max-width: 850px;
+        margin: 30px auto;
+        padding: 28px;
+        background: #ffffff;
+        border: 1px solid #d9dde2;
+        border-radius: 10px;
+        font-family: Arial, sans-serif;
+    }
+
+    .loan-header {
+        border-bottom: 1px solid #d9dde2;
+        margin-bottom: 24px;
+        padding-bottom: 16px;
+    }
+
+    .loan-header h1 {
+        margin: 0;
+        font-size: 26px;
+        color: #1f2933;
+    }
+
+    .loan-header p {
+        margin-top: 8px;
+        color: #52606d;
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 18px;
+        font-weight: bold;
+        margin-top: 24px;
+        margin-bottom: 12px;
+        color: #1f2933;
+    }
+
+    .form-row {
+        margin-bottom: 16px;
+    }
+
+    .form-row label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 6px;
+        color: #323f4b;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 9px;
+        border: 1px solid #b8c2cc;
+        border-radius: 5px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    textarea.form-control {
+        min-height: 90px;
+    }
+
+    .help-text {
+        color: #6b7280;
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .submit-area {
+        margin-top: 28px;
+        padding-top: 18px;
+        border-top: 1px solid #d9dde2;
+    }
+&lt;/style&gt;
+
+&lt;div class="loan-page"&gt;
+
+    &lt;div class="loan-header"&gt;
+        &lt;h1&gt;AI-Powered Loan Application Intake&lt;/h1&gt;
+        &lt;p&gt;
+            Submit a mortgage application for AI-assisted document review, missing information detection,
+            and underwriter processing.
+        &lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class="section-title"&gt;Application Summary&lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="title"&gt;Title&lt;/label&gt;
+        &lt;input class="form-control" type="text" id="title" name="title" required="required" /&gt;
+        &lt;div class="help-text"&gt;Example: Mortgage Application - API Test Applicant&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="description"&gt;Description&lt;/label&gt;
+        &lt;textarea class="form-control" id="description" name="description" required="required"&gt;&lt;/textarea&gt;
+        &lt;div class="help-text"&gt;Briefly describe the loan request.&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="section-title"&gt;Applicant Information&lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="full_name"&gt;Full Name&lt;/label&gt;
+        &lt;input class="form-control" type="text" id="full_name" name="full_name" /&gt;
+    &lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="email"&gt;Email&lt;/label&gt;
+        &lt;input class="form-control" type="email" id="email" name="email" /&gt;
+    &lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="phone_number"&gt;Phone Number&lt;/label&gt;
+        &lt;input class="form-control" type="text" id="phone_number" name="phone_number" /&gt;
+    &lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="date_of_birth"&gt;Date of Birth&lt;/label&gt;
+        &lt;input class="form-control" type="date" id="date_of_birth" name="date_of_birth" /&gt;
+    &lt;/div&gt;
+
+    &lt;div class="section-title"&gt;Loan Details&lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="loan_type"&gt;Loan Type&lt;/label&gt;
+        &lt;select class="form-control" id="loan_type" name="loan_type"&gt;
+            &lt;option value=""&gt;-- Select Loan Type --&lt;/option&gt;
+            &lt;option value="Home Purchase"&gt;Home Purchase&lt;/option&gt;
+            &lt;option value="Refinance"&gt;Refinance&lt;/option&gt;
+            &lt;option value="FHA"&gt;FHA&lt;/option&gt;
+            &lt;option value="VA"&gt;VA&lt;/option&gt;
+            &lt;option value="Conventional"&gt;Conventional&lt;/option&gt;
+        &lt;/select&gt;
+    &lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="requested_loan_amount"&gt;Requested Loan Amount&lt;/label&gt;
+        &lt;input class="form-control" type="number" id="requested_loan_amount" name="requested_loan_amount" /&gt;
+        &lt;div class="help-text"&gt;Enter numbers only. Example: 300000&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="form-row"&gt;
+        &lt;label for="property_address"&gt;Property Address&lt;/label&gt;
+        &lt;textarea class="form-control" id="property_address" name="property_address"&gt;&lt;/textarea&gt;
+    &lt;/div&gt;
+
+    &lt;div class="submit-area"&gt;
+        &lt;button type="submit" class="btn btn-primary"&gt;
+            Submit Loan Application
+        &lt;/button&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/g:ui_form&gt;
+
+&lt;/j:jelly&gt;]]&gt;&lt;/html&gt;&lt;name&gt;loan_application_intake&lt;/name&gt;&lt;processing_script&gt;&lt;![CDATA[(function processLoanApplicationPage() {
+
+    var actionName = request.getParameter("sysparm_action");
+
+    if (actionName != "submit_loan_application") {
+        return;
+    }
+
+    var TABLE = "x_kest_ai_powere_3_loan_application";
+
+    var title = request.getParameter("title") || "";
+    var description = request.getParameter("description") || "";
+
+    if (!title || !description) {
+        gs.addErrorMessage("Title and Description are required.");
+        return;
+    }
+
+    var gr = new GlideRecord(TABLE);
+    gr.initialize();
+
+    gr.setValue("title", String(title));
+    gr.setValue("description", String(description));
+
+    gr.setValue("status", "Submitted");
+    gr.setValue("source", "ServiceNow");
+
+    var fullName = request.getParameter("full_name") || "";
+    var email = request.getParameter("email") || "";
+    var phoneNumber = request.getParameter("phone_number") || "";
+    var dateOfBirth = request.getParameter("date_of_birth") || "";
+    var loanType = request.getParameter("loan_type") || "";
+    var requestedLoanAmount = request.getParameter("requested_loan_amount") || "";
+    var propertyAddress = request.getParameter("property_address") || "";
+
+    if (fullName) {
+        gr.setValue("full_name", String(fullName));
+    }
+
+    if (email) {
+        gr.setValue("email", String(email));
+    }
+
+    if (phoneNumber) {
+        gr.setValue("phone_number", String(phoneNumber));
+    }
+
+    if (dateOfBirth) {
+        gr.setValue("date_of_birth", String(dateOfBirth));
+    }
+
+    if (loanType) {
+        gr.setValue("loan_type", String(loanType));
+    }
+
+    if (requestedLoanAmount) {
+        gr.setValue("requested_loan_amount", String(requestedLoanAmount));
+    }
+
+    if (propertyAddress) {
+        gr.setValue("property_address", String(propertyAddress));
+    }
+
+    var sysId = gr.insert();
+
+    if (!sysId) {
+        gs.addErrorMessage("The loan application could not be created.");
+        return;
+    }
+
+    gs.addInfoMessage("Loan application created successfully.");
+
+    response.sendRedirect("/" + TABLE + ".do?sys_id=" + sysId);
+
+})();]]&gt;&lt;/processing_script&gt;&lt;sys_class_name&gt;sys_ui_page&lt;/sys_class_name&gt;&lt;sys_created_by&gt;janice.enwefa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-30 23:50:36&lt;/sys_created_on&gt;&lt;sys_id&gt;180084392bfdc790d139fdb56e91bfd4&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;loan_application_intake&lt;/sys_name&gt;&lt;sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AI Powered Loan Application Specialist - Janice"&gt;208a807b2be90710d139fdb56e91bfc1&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_page_180084392bfdc790d139fdb56e91bfd4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;janice.enwefa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-30 23:50:36&lt;/sys_updated_on&gt;&lt;/sys_ui_page&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1840121101</payload_hash>
+        <record_name>loan_application_intake</record_name>
+        <reverted_from/>
+        <source>3c8a807b2be90710d139fdb56e91bfc4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-06-30 23:50:36</sys_created_on>
+        <sys_id>1754c8fd2b310b90d139fdb56e91bf99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f1af11b160000001</sys_recorded_at>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-06-30 23:50:36</sys_updated_on>
+        <type>UI Page</type>
+        <update_guid>5354c8fd9d310b90a89c5fddc7335198</update_guid>
+        <update_guid_history>5354c8fd9d310b90a89c5fddc7335198:1840121101</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-07-01 01:49:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_page">sys_ui_page</sys_db_object>
+        <sys_id>aaefe938b5e448e08721b51e768b7100</sys_id>
+        <sys_metadata>180084392bfdc790d139fdb56e91bfd4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>loan_application_intake</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_scope_delete display_value="">076ff8ec354143348178c164198c9510</sys_scope_delete>
+        <sys_update_name>sys_ui_page_180084392bfdc790d139fdb56e91bfd4</sys_update_name>
+        <sys_update_version display_value="sys_ui_page_180084392bfdc790d139fdb56e91bfd4">1754c8fd2b310b90d139fdb56e91bf99</sys_update_version>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-07-01 01:49:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

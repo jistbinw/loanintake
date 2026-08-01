@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script/>
+        <description>Loan application intake page for AI-powered mortgage processing.</description>
+        <direct>true</direct>
+        <endpoint>x_kest_ai_powere_3_loan_application_intake.do</endpoint>
+        <html><![CDATA[<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly xmlns:j="jelly:core" xmlns:g="glide" trim="false">
+
+<g:ui_form>
+
+<input type="hidden" name="sysparm_action" value="submit_loan_application" />
+
+<style type="text/css">
+    body {
+        background: #f3f6f9;
+    }
+
+    .page-shell {
+        max-width: 1040px;
+        margin: 30px auto;
+        font-family: Arial, sans-serif;
+        color: #1f2933;
+    }
+
+    .hero {
+        background: linear-gradient(135deg, #0b2545 0%, #134e6f 55%, #0f766e 100%);
+        color: #ffffff;
+        border-radius: 20px;
+        padding: 34px;
+        margin-bottom: 22px;
+        box-shadow: 0 14px 32px rgba(15, 23, 42, 0.22);
+        overflow: hidden;
+        position: relative;
+    }
+
+    .hero:after {
+        content: "";
+        position: absolute;
+        right: -75px;
+        top: -75px;
+        width: 230px;
+        height: 230px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.10);
+    }
+
+    .hero-small {
+        display: inline-block;
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        font-size: 12px;
+        font-weight: bold;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+        color: #e0f2fe;
+    }
+
+    .hero h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1.15;
+        max-width: 750px;
+    }
+
+    .hero p {
+        margin: 12px 0 0 0;
+        max-width: 740px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #e5f6ff;
+    }
+
+    .step-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        margin-bottom: 22px;
+    }
+
+    .step-card {
+        background: #ffffff;
+        border: 1px solid #d9e2ec;
+        border-radius: 16px;
+        padding: 18px;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    .step-number {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: #0f766e;
+        color: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .step-card h3 {
+        margin: 0;
+        font-size: 15px;
+        color: #102a43;
+    }
+
+    .step-card p {
+        margin: 6px 0 0 0;
+        font-size: 13px;
+        line-height: 1.45;
+        color: #52606d;
+    }
+
+    .content-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 22px;
+        align-items: start;
+    }
+
+    .form-card,
+    .info-card {
+        background: #ffffff;
+        border: 1px solid #d9e2ec;
+        border-radius: 18px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    .form-card {
+        padding: 28px;
+    }
+
+    .info-card {
+        padding: 22px;
+        margin-bottom: 16px;
+    }
+
+    .form-title {
+        margin: 0 0 6px 0;
+        font-size: 24px;
+        color: #102a43;
+    }
+
+    .form-subtitle {
+        margin: 0 0 22px 0;
+        color: #627d98;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .section-label {
+        margin: 26px 0 14px 0;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #edf2f7;
+        font-size: 14px;
+        font-weight: bold;
+        color: #0f4c5c;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+    }
+
+    .field-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .form-row label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 7px;
+        color: #243b53;
+        font-size: 13px;
+    }
+
+    .required {
+        color: #c2410c;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #bcccdc;
+        border-radius: 10px;
+        font-size: 14px;
+        box-sizing: border-box;
+        background: #ffffff;
+    }
+
+    .form-control:focus {
+        border-color: #0f766e;
+        box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+        outline: none;
+    }
+
+    .help-text {
+        color: #829ab1;
+        font-size: 12px;
+        margin-top: 6px;
+        line-height: 1.4;
+    }
+
+    .notice-box {
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        color: #1e3a8a;
+        border-radius: 14px;
+        padding: 14px;
+        font-size: 13px;
+        line-height: 1.5;
+        margin-top: 20px;
+    }
+
+    .info-card h3 {
+        margin: 0 0 10px 0;
+        color: #102a43;
+        font-size: 17px;
+    }
+
+    .info-card p {
+        margin: 0;
+        color: #52606d;
+        font-size: 13px;
+        line-height: 1.55;
+    }
+
+    .info-list {
+        margin: 12px 0 0 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .info-list li {
+        margin-bottom: 10px;
+        color: #334e68;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .info-list li:before {
+        content: "•";
+        color: #0f766e;
+        font-weight: bold;
+        margin-right: 8px;
+    }
+
+    .submit-area {
+        margin-top: 28px;
+        padding-top: 22px;
+        border-top: 1px solid #edf2f7;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+    }
+
+    .submit-note {
+        color: #627d98;
+        font-size: 12px;
+        line-height: 1.4;
+        max-width: 420px;
+    }
+
+    .btn-submit {
+        background: #0f766e;
+        color: #ffffff;
+        border: none;
+        border-radius: 999px;
+        padding: 12px 24px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 8px 18px rgba(15, 118, 110, 0.25);
+    }
+
+    .btn-submit:hover {
+        background: #115e59;
+    }
+
+    @media screen and (max-width: 900px) {
+        .step-row,
+        .content-grid,
+        .field-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .submit-area {
+            display: block;
+        }
+
+        .btn-submit {
+            margin-top: 16px;
+            width: 100%;
+        }
+    }
+</style>
+
+<div class="page-shell">
+
+    <div class="hero">
+        <div class="hero-small">Home Loan Application</div>
+        <h1>Start Your Mortgage Application</h1>
+        <p>
+            Tell us who you are and what type of loan you are requesting. After submitting,
+            you will be able to attach your loan documents so your application can be reviewed.
+        </p>
+    </div>
+
+    <div class="step-row">
+        <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Enter Basic Details</h3>
+            <p>Provide your contact information and the type of loan you are requesting.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Attach Documents</h3>
+            <p>Upload your mortgage packet or supporting documents after the application is created.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Track Review</h3>
+            <p>Your application will move through review and the final notes will be available on your application record.</p>
+        </div>
+    </div>
+
+    <div class="content-grid">
+
+        <div class="form-card">
+            <h2 class="form-title">Application Intake</h2>
+            <p class="form-subtitle">
+                Complete the required fields below. Detailed information from your mortgage documents,
+                such as property address, employer, income, assets, and tax year, will be reviewed from your uploaded documents.
+            </p>
+
+            <div class="section-label">Your Information</div>
+
+            <div class="field-grid">
+                <div class="form-row">
+                    <label for="full_name">Full Name <span class="required">*</span></label>
+                    <input class="form-control" type="text" id="full_name" name="full_name" required="required" />
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input class="form-control" type="email" id="email" name="email" required="required" />
+                </div>
+
+                <div class="form-row">
+                    <label for="phone_number">Phone Number <span class="required">*</span></label>
+                    <input class="form-control" type="text" id="phone_number" name="phone_number" required="required" />
+                </div>
+
+                <div class="form-row">
+                    <label for="date_of_birth">Date of Birth <span class="required">*</span></label>
+                    <input class="form-control" type="date" id="date_of_birth" name="date_of_birth" required="required" />
+                </div>
+            </div>
+
+            <div class="section-label">Loan Request</div>
+
+            <div class="field-grid">
+                <div class="form-row">
+                    <label for="loan_type">Loan Type <span class="required">*</span></label>
+                    <select class="form-control" id="loan_type" name="loan_type" required="required">
+                        <option value="">-- Select Loan Type --</option>
+                        <option value="Home Purchase">Home Purchase</option>
+                        <option value="Refinance">Refinance</option>
+                        <option value="FHA">FHA</option>
+                        <option value="VA">VA</option>
+                        <option value="Conventional">Conventional</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="requested_loan_amount">Requested Loan Amount <span class="required">*</span></label>
+                    <input class="form-control" type="number" id="requested_loan_amount" name="requested_loan_amount" required="required" />
+                    <div class="help-text">Enter numbers only. Example: 300000</div>
+                </div>
+            </div>
+
+            <div class="notice-box">
+                You do not need to manually enter property address, income, employment, tax, or asset details here.
+                Those items will be reviewed from the documents you attach after submitting this intake form.
+            </div>
+
+            <div class="submit-area">
+                <div class="submit-note">
+                    After you submit, your application record will open. Use the attachment button on the record to upload your mortgage documents.
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Continue to Document Upload
+                </button>
+            </div>
+        </div>
+
+        <div>
+            <div class="info-card">
+                <h3>What you will need</h3>
+                <p>
+                    Have your mortgage packet or supporting loan documents ready to attach after submitting this form.
+                </p>
+                <ul class="info-list">
+                    <li>Mortgage or loan application packet</li>
+                    <li>Income or employment documents</li>
+                    <li>Bank or asset information</li>
+                    <li>Tax-related documents, if available</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3>After you submit</h3>
+                <p>
+                    Your application will be created and moved into review. You can return to the record to view the current status and any review notes.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Need help?</h3>
+                <p>
+                    Make sure your contact information is accurate so the loan team can follow up if additional information is needed.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</g:ui_form>
+
+</j:jelly>]]></html>
+        <name>loan_application_intake</name>
+        <processing_script><![CDATA[(function processLoanApplicationPage() {
+
+    var actionName = request.getParameter("sysparm_action");
+
+    if (actionName != "submit_loan_application") {
+        return;
+    }
+
+    var TABLE = "x_kest_ai_powere_3_loan_application";
+
+    var fullName = request.getParameter("full_name") || "";
+    var email = request.getParameter("email") || "";
+    var phoneNumber = request.getParameter("phone_number") || "";
+    var dateOfBirth = request.getParameter("date_of_birth") || "";
+    var loanType = request.getParameter("loan_type") || "";
+    var requestedLoanAmount = request.getParameter("requested_loan_amount") || "";
+
+    if (!fullName || !email || !phoneNumber || !dateOfBirth || !loanType || !requestedLoanAmount) {
+        gs.addErrorMessage("Please complete all required fields before submitting the loan application.");
+        return;
+    }
+
+    var gr = new GlideRecord(TABLE);
+    gr.initialize();
+
+    var generatedTitle = "Mortgage Application - " + String(fullName);
+
+    var generatedDescription = "Loan application submitted through the intake page for " +
+        String(fullName) + ". Loan type: " + String(loanType) +
+        ". Requested loan amount: $" + String(requestedLoanAmount) +
+        ". Mortgage packet details will be extracted during AI processing.";
+
+    gr.setValue("title", generatedTitle);
+    gr.setValue("description", generatedDescription);
+
+    gr.setValue("full_name", String(fullName));
+    gr.setValue("email", String(email));
+    gr.setValue("phone_number", String(phoneNumber));
+    gr.setValue("date_of_birth", String(dateOfBirth));
+    gr.setValue("loan_type", String(loanType));
+    gr.setValue("requested_loan_amount", String(requestedLoanAmount));
+
+    gr.setValue("status", "Submitted");
+    gr.setValue("source", "ServiceNow");
+
+    var sysId = gr.insert();
+
+    if (!sysId) {
+        gs.addErrorMessage("The loan application could not be created.");
+        return;
+    }
+
+    gs.addInfoMessage("Your loan application was created successfully. Please attach your mortgage documents to continue.");
+
+    response.sendRedirect("/" + TABLE + ".do?sys_id=" + sysId);
+
+})();]]></processing_script>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>janice.enwefa</sys_created_by>
+        <sys_created_on>2026-07-01 01:53:13</sys_created_on>
+        <sys_id>7b7f98f12bb90b90d139fdb56e91bf43</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>loan_application_intake</sys_name>
+        <sys_package display_value="AI Powered Loan Application Specialist - Janice" source="x_kest_ai_powere_3">208a807b2be90710d139fdb56e91bfc1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AI Powered Loan Application Specialist - Janice">208a807b2be90710d139fdb56e91bfc1</sys_scope>
+        <sys_update_name>sys_ui_page_7b7f98f12bb90b90d139fdb56e91bf43</sys_update_name>
+        <sys_updated_by>janice.enwefa</sys_updated_by>
+        <sys_updated_on>2026-07-06 21:10:47</sys_updated_on>
+    </sys_ui_page>
+</record_update>
